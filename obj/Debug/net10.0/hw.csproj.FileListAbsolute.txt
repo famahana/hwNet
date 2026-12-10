@@ -1,0 +1,14 @@
+C:\Users\famahana\Desktop\123\hw\bin\Debug\net10.0\hw.exe
+C:\Users\famahana\Desktop\123\hw\bin\Debug\net10.0\hw.deps.json
+C:\Users\famahana\Desktop\123\hw\bin\Debug\net10.0\hw.runtimeconfig.json
+C:\Users\famahana\Desktop\123\hw\bin\Debug\net10.0\hw.dll
+C:\Users\famahana\Desktop\123\hw\bin\Debug\net10.0\hw.pdb
+C:\Users\famahana\Desktop\123\hw\obj\Debug\net10.0\hw.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\famahana\Desktop\123\hw\obj\Debug\net10.0\hw.AssemblyInfoInputs.cache
+C:\Users\famahana\Desktop\123\hw\obj\Debug\net10.0\hw.AssemblyInfo.cs
+C:\Users\famahana\Desktop\123\hw\obj\Debug\net10.0\hw.csproj.CoreCompileInputs.cache
+C:\Users\famahana\Desktop\123\hw\obj\Debug\net10.0\hw.dll
+C:\Users\famahana\Desktop\123\hw\obj\Debug\net10.0\refint\hw.dll
+C:\Users\famahana\Desktop\123\hw\obj\Debug\net10.0\hw.pdb
+C:\Users\famahana\Desktop\123\hw\obj\Debug\net10.0\hw.genruntimeconfig.cache
+C:\Users\famahana\Desktop\123\hw\obj\Debug\net10.0\ref\hw.dll
